@@ -1,0 +1,175 @@
+.action-button{
+    display: flex;
+    justify-content: center;
+gap: 15px;
+margin-top: 1.5rem;
+}
+#retry-btn{
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+#next-level-btn{
+    background-color: #2ecc71;
+    color: aqua;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+#retry-btn:hover{background-color: #c0392b;}
+#next-level-btn:hover{background-color: #27ae60;}
+/* --- AMÉLIORATION DU TITRE --- */
+header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    /* Effet dégradé sur le texte */
+    background: linear-gradient(135deg, #6c5ce7 0%, #ff7675 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Ombre légère sous le titre */
+    filter: drop-shadow(2px 4px 6px rgba(108, 92, 231, 0.2));
+    margin-bottom: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+header h1:hover {
+    transform: scale(1.03);
+}
+
+/* --- BOUTON : QUESTION SUIVANTE --- */
+#next-btn {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px; /* Bords très arrondis style capsule */
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4);
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+    width: 100%;
+}
+
+#next-btn:hover {
+    background: linear-gradient(135deg, #5b4bc4, #8c7ae6);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(108, 92, 231, 0.6);
+}
+
+#next-btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(108, 92, 231, 0.4);
+}
+
+
+#next-level-btn:hover {
+    background: linear-gradient(135deg, #00a383, #00b5b2);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 7px 20px rgba(0, 184, 148, 0.6);
+}
+
+#next-level-btn:active {
+    transform: translateY(-1px);
+}
+/* --- 1. FOND D'ÉCRAN --- */
+body {
+    /* Image de fond anime/manga avec superposition sombre pour la lisibilité */
+    background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                url('https://images.alphacoders.com/605/605592.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* L'effet de transparence sur la carte du quiz pour voir le fond */
+.main-container {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px); /* Flou d'arrière-plan moderne */
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* --- 2. RÉDUCTION DE LA TAILLE DES IMAGES --- */
+
+/* Image pendant le quiz */
+#question-image {
+    width: 100%;
+    max-height: 239px; /* Réduit de 200px à 140px */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Image du résultat final */
+#result-image {
+    max-width: 400px; /* Taille contrôlée et réduite */
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 1rem auto;
+    display: block;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+/* --- SECTION DES BOUTONS D'ACTION (ÉCRAN RÉSULTAT) --- */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 1.5rem;
+    width: 100%;
+}
+
+/* Bouton Niveau Suivant (Style Capsule Vert/Cyan) */
+#result-screen #next-level-btn {
+    background: linear-gradient(135deg, #00b894, #00cec9) !important;
+    color: #e61313 !important;
+    border: none !important;
+    padding: 14px 28px !important;
+    border-radius: 50px !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 15px rgba(0, 184, 148, 0.4) !important;
+    transition: all 0.3s ease !important;
+    display: inline-block;
+}
+#next-level-btn{
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 500px; /* Bords très arrondis style capsule */
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.4);
+    transition: all 0.3s ease;
+    margin-top: 1.5rem;
+    width: 100%;
+}

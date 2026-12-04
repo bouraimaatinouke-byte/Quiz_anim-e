@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Anime Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- En-tête -->
+        <header>
+            <h1 id="level-title">Quiz Anime - Niveau 1</h1>
+            <p id="level-subtitle">Testez vos connaissances !</p>
+        </header>
+
+        <!-- Zone du Quiz -->
+        <div id="quiz-screen">
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            
+            <div id="question-container">
+                <img id="question-image" src="" alt="images/anime quiz.jpg" class="hide">
+                <h2 id="question-text">Chargement de la question...</h2>
+            </div>
+
+            <!-- Réponses dynamiques -->
+            <div id="answer-area"></div>
+
+            <button id="next-btn" class="hide">Question Suivante</button>
+        </div>
+
+        <!-- Zone de Fin de Niveau -->
+        <div id="result-screen" class="hide">
+            <h2>Résultat du Niveau</h2>
+            <p id="final-score-text"></p>
+            <img id="result-image" src="images/resultat.jpg" alt="resultat">
+            <p id="result-message"></p>
+            
+            <div class="action-buttons">
+                <button id="retry-btn" class="hide">Recommencer ce niveau</button>
+                <button id="next-level-btn" class="hide">Niveau Suivant -></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Le script chargé après le HTML -->
+    <script src="script.js"></script>
+</body>
+</html>
